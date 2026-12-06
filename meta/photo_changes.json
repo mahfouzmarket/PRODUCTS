@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-06T19:40:07+02:00",
+ "updated": "2026-12-06T23:50:16+02:00",
  "note": "Store photos changed in the last 30 days (photo detector). Cashier POS screens re-download these files when the blob differs from their copy.",
  "items": {
   "ID400006.jpg": {
@@ -1272,8 +1272,8 @@
   "ID7000172.jpg": {
    "file": "ID7000172.jpg",
    "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID7000172.jpg",
-   "blob": "554d30c1768271f3e8ee6241c002e06886970f93",
-   "at": "2026-11-26T13:11:15+02:00"
+   "blob": "865d6968183c373a261f57b659ffba740522e45f",
+   "at": "2026-12-06T23:50:16+02:00"
   },
   "ID301330.jpg": {
    "file": "ID301330.jpg",
@@ -8804,6 +8804,36 @@
    "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301528.jpg",
    "blob": "83bd6b4ccdc31c3f490d3154403189a527afdfec",
    "at": "2026-12-06T15:50:33+02:00"
+  },
+  "ID200055.jpg": {
+   "file": "ID200055.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID200055.jpg",
+   "blob": "c91fda4a19a121ac347751ef2ef1c085325326b0",
+   "at": "2026-12-06T23:50:16+02:00"
+  },
+  "ID200056.jpg": {
+   "file": "ID200056.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID200056.jpg",
+   "blob": "6b923ea575c595af9a2c0e07ea8f07771692d3a3",
+   "at": "2026-12-06T23:50:16+02:00"
+  },
+  "ID200057.jpg": {
+   "file": "ID200057.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID200057.jpg",
+   "blob": "f72fd8065b51dd93b2696ce28d31b835ab330f89",
+   "at": "2026-12-06T23:50:16+02:00"
+  },
+  "ID200058.jpg": {
+   "file": "ID200058.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID200058.jpg",
+   "blob": "d1f44a961ec7c988f437bbf7f17a28b59350bd98",
+   "at": "2026-12-06T23:50:16+02:00"
+  },
+  "ID6000023.jpg": {
+   "file": "ID6000023.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID6000023.jpg",
+   "blob": "c800f6af09b07395a1ecae4bfc631793660bbdf1",
+   "at": "2026-12-06T23:50:16+02:00"
   }
  }
 }
