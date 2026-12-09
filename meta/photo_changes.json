@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-09T16:23:59+02:00",
+ "updated": "2026-12-09T17:39:59+02:00",
  "note": "Store photos changed in the last 30 days (photo detector). Cashier POS screens re-download these files when the blob differs from their copy.",
  "items": {
   "ID400006.jpg": {
@@ -8966,6 +8966,12 @@
    "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301540.jpg",
    "blob": "1652625db20122134a3d1e6a14da3cc8114b33ef",
    "at": "2026-12-09T16:23:59+02:00"
+  },
+  "ID301537.jpg": {
+   "file": "ID301537.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301537.jpg",
+   "blob": "31415baebbb7e1c1f53578dd3a0a735c9fa296b1",
+   "at": "2026-12-09T17:39:59+02:00"
   }
  }
 }
