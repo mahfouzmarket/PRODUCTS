@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14T13:19:24+02:00",
+ "updated": "2026-12-14T17:13:48+02:00",
  "note": "Store photos changed in the last 30 days (photo detector). Cashier POS screens re-download these files when the blob differs from their copy.",
  "items": {
   "ID400006.jpg": {
@@ -414,8 +414,8 @@
   "ID100093.jpg": {
    "file": "ID100093.jpg",
    "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID100093.jpg",
-   "blob": "6c255a6b002d1389d9aee228c24494d7193a7e85",
-   "at": "2026-11-18T07:07:50+02:00"
+   "blob": "a28f688a5b5a066099c5c0c475de8d66cf44bd4e",
+   "at": "2026-12-14T17:13:48+02:00"
   },
   "ID100096.jpg": {
    "file": "ID100096.jpg",
@@ -9122,6 +9122,36 @@
    "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID7000192.jpg",
    "blob": "5294b0c246a2873a10da42cd438262bbf89c7d2f",
    "at": "2026-12-14T13:19:24+02:00"
+  },
+  "ID301552.jpg": {
+   "file": "ID301552.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301552.jpg",
+   "blob": "fe639dcd8a605036d351d41a480e47ed787a28ee",
+   "at": "2026-12-14T17:13:48+02:00"
+  },
+  "ID301554.jpg": {
+   "file": "ID301554.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301554.jpg",
+   "blob": "a28f688a5b5a066099c5c0c475de8d66cf44bd4e",
+   "at": "2026-12-14T17:13:48+02:00"
+  },
+  "ID301556.jpg": {
+   "file": "ID301556.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301556.jpg",
+   "blob": "4fb0b486bee8e7d2f836be9e12f660284cf01c2f",
+   "at": "2026-12-14T17:13:48+02:00"
+  },
+  "ID301558.jpg": {
+   "file": "ID301558.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301558.jpg",
+   "blob": "b6a7e7c8ccc7edad37ee50a930f5f4848c60e887",
+   "at": "2026-12-14T17:13:48+02:00"
+  },
+  "ID301559.jpg": {
+   "file": "ID301559.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301559.jpg",
+   "blob": "4e182137b25568cddee26ba3caf420a4a296d0e0",
+   "at": "2026-12-14T17:13:48+02:00"
   }
  }
 }
