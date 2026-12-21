@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19T02:02:29+02:00",
+ "updated": "2026-12-21T08:06:59+02:00",
  "note": "Store photos changed in the last 30 days (photo detector). Cashier POS screens re-download these files when the blob differs from their copy.",
  "items": {
   "ID17411.jpg": {
@@ -27,12 +27,6 @@
    "blob": "a28f688a5b5a066099c5c0c475de8d66cf44bd4e",
    "at": "2026-12-14T17:13:48+02:00"
   },
-  "ID100126.jpg": {
-   "file": "ID100126.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID100126.jpg",
-   "blob": "07392be60bbf8647329f5fa320a79ea9f17aacf0",
-   "at": "2026-11-19T14:11:18+02:00"
-  },
   "ID301424.jpg": {
    "file": "ID301424.jpg",
    "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301424.jpg",
@@ -44,198 +38,6 @@
    "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID7000152.jpg",
    "blob": "dcc8a30f280773f4fc7a9f148cb7157d24f4d5bb",
    "at": "2026-12-01T21:47:23+02:00"
-  },
-  "ID301437.jpg": {
-   "file": "ID301437.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301437.jpg",
-   "blob": "8acc5f35eeb67316e617dcea5fcbe1c3e1ac23d0",
-   "at": "2026-11-19T11:06:36+02:00"
-  },
-  "ID301440.jpg": {
-   "file": "ID301440.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301440.jpg",
-   "blob": "8c0438b3acc38e8de53dc926377d57298689f2c0",
-   "at": "2026-11-19T11:06:36+02:00"
-  },
-  "ID301438.jpg": {
-   "file": "ID301438.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301438.jpg",
-   "blob": "ead6c6b8c5ea91c4b2a1ca8e4e0f9cc25c22b2e1",
-   "at": "2026-11-19T11:22:33+02:00"
-  },
-  "ID301439.jpg": {
-   "file": "ID301439.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301439.jpg",
-   "blob": "f03600c7786ea1aa98ea2fd3ea18436d9f9cebdd",
-   "at": "2026-11-20T09:31:04+02:00"
-  },
-  "ID301441.jpg": {
-   "file": "ID301441.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301441.jpg",
-   "blob": "60ac98b4c6997a3b8c41d4f23b9c570bff699417",
-   "at": "2026-11-20T09:31:04+02:00"
-  },
-  "ID301442.jpg": {
-   "file": "ID301442.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301442.jpg",
-   "blob": "b8b79c90a21387e940baec680a4c49e7269c83c5",
-   "at": "2026-11-20T09:31:04+02:00"
-  },
-  "ID301429.jpg": {
-   "file": "ID301429.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301429.jpg",
-   "blob": "9566d9b5c06d672e591d4ad93daf1a8be4ef7ca8",
-   "at": "2026-11-19T12:08:31+02:00"
-  },
-  "ID301430.jpg": {
-   "file": "ID301430.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301430.jpg",
-   "blob": "020c97ba31123b54d028ea4ae52b068ba655fe11",
-   "at": "2026-11-19T12:08:31+02:00"
-  },
-  "ID301431.jpg": {
-   "file": "ID301431.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301431.jpg",
-   "blob": "7a5bff84b633ab7e7955738fce1ab347bdd6c789",
-   "at": "2026-11-19T12:08:31+02:00"
-  },
-  "ID301432.jpg": {
-   "file": "ID301432.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301432.jpg",
-   "blob": "0626229e56ddfaf4fc9fd730e785e38d37d10862",
-   "at": "2026-11-19T12:08:31+02:00"
-  },
-  "ID301443.jpg": {
-   "file": "ID301443.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301443.jpg",
-   "blob": "da9304240ac190b972e2c758ba423941bbba1630",
-   "at": "2026-11-19T13:55:36+02:00"
-  },
-  "ID301444.jpg": {
-   "file": "ID301444.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301444.jpg",
-   "blob": "6c5d1c7e2ce46b284f17f5320129f71a571be19a",
-   "at": "2026-11-19T14:11:18+02:00"
-  },
-  "ID301445.jpg": {
-   "file": "ID301445.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301445.jpg",
-   "blob": "914eff48feadd052c807ed69cecec48c03698071",
-   "at": "2026-11-19T14:11:18+02:00"
-  },
-  "ID7000159.jpg": {
-   "file": "ID7000159.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID7000159.jpg",
-   "blob": "7f3de7f457f498c60c56b66dc450153f34ddf163",
-   "at": "2026-11-19T14:11:18+02:00"
-  },
-  "ID301454.jpg": {
-   "file": "ID301454.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301454.jpg",
-   "blob": "8a624c720ef4f4e0b8f5f5f09e4f8c2d32253123",
-   "at": "2026-11-20T17:35:23+02:00"
-  },
-  "ID301447.jpg": {
-   "file": "ID301447.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301447.jpg",
-   "blob": "a18fb5e7aef7424e5c1226c9a420d556102b68bd",
-   "at": "2026-11-20T17:56:24+02:00"
-  },
-  "ID301448.jpg": {
-   "file": "ID301448.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301448.jpg",
-   "blob": "eec8567e2a6cd628820fd28338647ed3139fd793",
-   "at": "2026-11-20T17:56:24+02:00"
-  },
-  "ID301449.jpg": {
-   "file": "ID301449.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301449.jpg",
-   "blob": "7ce1bd2b101764d564d1f5158eaa54e7f319dbdc",
-   "at": "2026-11-20T17:56:24+02:00"
-  },
-  "ID301453.jpg": {
-   "file": "ID301453.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301453.jpg",
-   "blob": "716af27c63aafa1f0f5295a50c53e890ac8c5d0e",
-   "at": "2026-11-20T17:56:24+02:00"
-  },
-  "ID301455.jpg": {
-   "file": "ID301455.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301455.jpg",
-   "blob": "e8ab808f53be683594e5647c6c07d5f9605533f5",
-   "at": "2026-11-20T17:56:24+02:00"
-  },
-  "ID90208.jpg": {
-   "file": "ID90208.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID90208.jpg",
-   "blob": "3481905a676443ea8b19922c0f621a43dbfd5ca7",
-   "at": "2026-11-20T18:13:04+02:00"
-  },
-  "ID301433.jpg": {
-   "file": "ID301433.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301433.jpg",
-   "blob": "bd72a3da2cb3dff083b8733be62f9b6d96e76323",
-   "at": "2026-11-20T19:47:52+02:00"
-  },
-  "ID301434.jpg": {
-   "file": "ID301434.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301434.jpg",
-   "blob": "94e303ceec9f457883d5ab5eedfdcbd4bb622c36",
-   "at": "2026-11-20T18:13:04+02:00"
-  },
-  "ID301435.jpg": {
-   "file": "ID301435.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301435.jpg",
-   "blob": "c2f18b76160651a00dadfeb47d16943961ea61d5",
-   "at": "2026-11-20T18:13:04+02:00"
-  },
-  "ID301436.jpg": {
-   "file": "ID301436.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301436.jpg",
-   "blob": "c17d1f4790e326a53348c19d7d58759ae62b1b6a",
-   "at": "2026-11-20T19:47:52+02:00"
-  },
-  "ID301446.jpg": {
-   "file": "ID301446.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301446.jpg",
-   "blob": "c0149d2ed61ee773cfe098363d6c70b79590ff62",
-   "at": "2026-11-20T18:13:04+02:00"
-  },
-  "ID301450.jpg": {
-   "file": "ID301450.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301450.jpg",
-   "blob": "d126d12d8e614f9449565349f062de99a80e8fee",
-   "at": "2026-11-20T18:13:04+02:00"
-  },
-  "ID301451.jpg": {
-   "file": "ID301451.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301451.jpg",
-   "blob": "8ef5b069060802d129eaf709558dda0f211b4e1b",
-   "at": "2026-11-20T18:13:04+02:00"
-  },
-  "ID301452.jpg": {
-   "file": "ID301452.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301452.jpg",
-   "blob": "7940d88691a122d7658ae5e2dc19d43c202653bf",
-   "at": "2026-11-20T18:13:04+02:00"
-  },
-  "ID301456.jpg": {
-   "file": "ID301456.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301456.jpg",
-   "blob": "e6ef040de2c269dda98b3cd8aa6baa878db88180",
-   "at": "2026-11-20T18:13:04+02:00"
-  },
-  "ID301457.jpg": {
-   "file": "ID301457.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301457.jpg",
-   "blob": "ef0e20cafa464acedb16a7e0105f1ce5dc00e098",
-   "at": "2026-11-20T18:13:04+02:00"
-  },
-  "ID400049.jpg": {
-   "file": "ID400049.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID400049.jpg",
-   "blob": "44382d308a29ddfa41b08cdd46123259f83d5b6c",
-   "at": "2026-11-20T19:47:52+02:00"
   },
   "ID301458.jpg": {
    "file": "ID301458.jpg",
@@ -8846,6 +8648,78 @@
    "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301618.jpg",
    "blob": "6b7c917aaba27e0f3328cf68d0d381642ec76bbf",
    "at": "2026-12-18T12:09:07+02:00"
+  },
+  "ID21759.jpg": {
+   "file": "ID21759.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID21759.jpg",
+   "blob": "65a5f97173a52c7e6ad60f1543b5a8a1c41c2d02",
+   "at": "2026-12-21T08:06:59+02:00"
+  },
+  "ID301619.jpg": {
+   "file": "ID301619.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301619.jpg",
+   "blob": "e00246ec8ec968fc060f88d05e96f8eca778f375",
+   "at": "2026-12-21T08:06:59+02:00"
+  },
+  "ID301620.jpg": {
+   "file": "ID301620.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301620.jpg",
+   "blob": "2064068ed4d483315bacb72909daf4fab33936c4",
+   "at": "2026-12-21T08:06:59+02:00"
+  },
+  "ID301621.jpg": {
+   "file": "ID301621.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301621.jpg",
+   "blob": "7f02e9f61647d59ccf9bd9cc19157f9f020c4ea1",
+   "at": "2026-12-21T08:06:59+02:00"
+  },
+  "ID301622.jpg": {
+   "file": "ID301622.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301622.jpg",
+   "blob": "5aa70d0ac19559207611dd09374908038c01d755",
+   "at": "2026-12-21T08:06:59+02:00"
+  },
+  "ID301623.jpg": {
+   "file": "ID301623.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301623.jpg",
+   "blob": "5408e56352928387844dfbc6c67bedf3ba09351b",
+   "at": "2026-12-21T08:06:59+02:00"
+  },
+  "ID301624.jpg": {
+   "file": "ID301624.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301624.jpg",
+   "blob": "c0ab9b54ef6c768b27ba790888b86fd16fe2ff51",
+   "at": "2026-12-21T08:06:59+02:00"
+  },
+  "ID301625.jpg": {
+   "file": "ID301625.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301625.jpg",
+   "blob": "c91f4d3a92d4644f3f7b92ba52194989a6813d42",
+   "at": "2026-12-21T08:06:59+02:00"
+  },
+  "ID301626.jpg": {
+   "file": "ID301626.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301626.jpg",
+   "blob": "728b5b04163136cfd25108d81119d5f09113c092",
+   "at": "2026-12-21T08:06:59+02:00"
+  },
+  "ID301630.jpg": {
+   "file": "ID301630.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301630.jpg",
+   "blob": "9e7ae299ef33cac9102b8cf42ce7bea99b9080ad",
+   "at": "2026-12-21T08:06:59+02:00"
+  },
+  "ID301637.jpg": {
+   "file": "ID301637.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301637.jpg",
+   "blob": "eb0bfa1afbb2c60e4730055386f4a3a9122e8bf3",
+   "at": "2026-12-21T08:06:59+02:00"
+  },
+  "ID301638.jpg": {
+   "file": "ID301638.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301638.jpg",
+   "blob": "39b24ab0809b3ccbc4199f4ca2a57376bd4dede6",
+   "at": "2026-12-21T08:06:59+02:00"
   }
  }
 }
