@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T08:41:37+02:00",
+ "updated": "2026-12-30T10:22:51+02:00",
  "note": "Store photos changed in the last 30 days (photo detector). Cashier POS screens re-download these files when the blob differs from their copy.",
  "items": {
   "ID100093.jpg": {
@@ -44,30 +44,6 @@
    "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID20625.jpg",
    "blob": "1e2e44f362fc570a75db8691d9b695e6b4df95d6",
    "at": "2026-11-30T23:11:29+02:00"
-  },
-  "ID18160.jpg": {
-   "file": "ID18160.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID18160.jpg",
-   "blob": "699ff2b491adc5f815322770a5ae62577cbf979d",
-   "at": "2026-11-30T08:42:24+02:00"
-  },
-  "ID301481.jpg": {
-   "file": "ID301481.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301481.jpg",
-   "blob": "56736ed12094ef2b6e524594438a62e7279e3c82",
-   "at": "2026-11-30T08:42:24+02:00"
-  },
-  "ID301482.jpg": {
-   "file": "ID301482.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301482.jpg",
-   "blob": "899b319693dff538110098e5a405cbddffcab9f4",
-   "at": "2026-11-30T08:42:24+02:00"
-  },
-  "ID301480.jpg": {
-   "file": "ID301480.jpg",
-   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301480.jpg",
-   "blob": "aa1f555426d05ee2ed1c52a46d7c7ec524ef3f2e",
-   "at": "2026-11-30T08:49:07+02:00"
   },
   "ID301483.jpg": {
    "file": "ID301483.jpg",
@@ -4442,6 +4418,24 @@
    "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301668.jpg",
    "blob": "9279bdeb750d19ccfc725c8dd96a62e4b421c750",
    "at": "2026-12-30T08:41:37+02:00"
+  },
+  "ID301669.jpg": {
+   "file": "ID301669.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301669.jpg",
+   "blob": "a255dfcc809be66e2350790e7bf6d5b281a3091d",
+   "at": "2026-12-30T10:22:51+02:00"
+  },
+  "ID301670.jpg": {
+   "file": "ID301670.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301670.jpg",
+   "blob": "7657c1882b34d9e5ae2fc782a4b24c92ce30d809",
+   "at": "2026-12-30T10:22:51+02:00"
+  },
+  "ID301671.jpg": {
+   "file": "ID301671.jpg",
+   "url": "https://raw.githubusercontent.com/mahfouzmarket/PRODUCTS/main/images/ID301671.jpg",
+   "blob": "d712e1a4bef165d9f684d3d48cfa7122799f7331",
+   "at": "2026-12-30T10:22:51+02:00"
   }
  }
 }
